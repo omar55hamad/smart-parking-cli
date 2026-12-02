@@ -29,3 +29,8 @@ A command-line automation tool simulating a barrier-free parking payment system.
 * **Grace Period:** First 15 minutes are free.
 * **Standard Rate:** 2.0 TL per minute after 15 minutes.
 * **Unpaid Debt:** If balance is insufficient at exit, the vehicle exits without blocking traffic, and a debt flag prevents future entries until settled.
+
+**Group:** Cash Compilers  
+**Team Members:**  
+* OMAR HAMAD (`220911306`)  
+* LOAY SALEH (`220901438`)  
